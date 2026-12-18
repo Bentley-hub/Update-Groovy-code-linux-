@@ -1,6 +1,5 @@
 pipeline {
     agent { label 'built-in' }
-    triggers { cron('H 3 * * 0') }
     options { disableConcurrentBuilds() }
     environment { DEBIAN_FRONTEND = 'noninteractive' }
     stages {
